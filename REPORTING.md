@@ -71,7 +71,8 @@ This document provides a single, authoritative reference for reporting scams, fr
 
 ## 🔒 Fake Account Breach & Password Reset Emails  
 
-Scammers frequently send fake “account breached,” “password changed,” or “sign-in detected” emails designed to trigger urgency. **Do not click links, do not open attachments, and do not reply.**
+Scammers frequently send fake “account breached,” “password changed,” or “sign-in detected” emails designed to trigger urgency. 
+**Do not click links, do not open attachments, and do not reply.**
 
 ### 🍎 Apple (iCloud, Apple ID)
 - Forward suspicious email to: **reportphishing@apple.com**  
