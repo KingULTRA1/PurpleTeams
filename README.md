@@ -50,5 +50,5 @@ No code submissions that automate scanning, collection, or offensive actions are
 
 ---
 
-Ultra — 𝕏 [Follow Ultra1](https://twitter.com/Ultra1)  
+Ultra on 𝕏 [Follow Ultra1](https://twitter.com/Ultra1)  
 KingULTRA1
