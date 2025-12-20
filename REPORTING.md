@@ -117,6 +117,6 @@ Scammers frequently send fake “account breached,” “password changed,” or
 - Collect timestamps, URLs, phone numbers, email headers, wallet addresses, and transaction IDs.  
 - Screenshots should be unaltered.  
 - Store reports and evidence locally where possible.  
-- Submit reports promptly—time matters for financial recovery.
+- Submit reports promptly time matters for financial recovery.
 
 This guide is informational and coordination-focused. It does not provide legal advice.
