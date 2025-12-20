@@ -85,10 +85,28 @@ Scammers frequently send fake “account breached,” “password changed,” or
 - Forward suspicious email to: **reportphishing@google.com**  
 - Use Gmail’s “Report phishing” feature if available.
 
+### 💰 PayPal
+- Forward suspicious email to: **spoof@paypal.com**  
+
+### 🛒 Amazon
+- Forward suspicious email to: **stop-spoofing@amazon.com**  
+
+### 🛍️ eBay
+- Forward suspicious email to: **spoof@ebay.com**  
+
+### 👥 Facebook / Meta
+- Forward suspicious email to: **phish@fb.com**  
+
+### 💼 LinkedIn
+- Forward suspicious email to: **phishing@linkedin.com**  
+
+### 🐦 Twitter / X
+- Forward suspicious email to: **abuse@twitter.com**  
+
 ### ⚠️ General Guidance
-- Legitimate providers never demand urgent action through email links.
-- Always type domains manually when logging in.
-- Preserve original emails with full headers when reporting.
+- Legitimate providers never demand urgent action through email links.  
+- Always type domains manually when logging in.  
+- Preserve original emails with full headers when reporting.  
 
 ---
 
